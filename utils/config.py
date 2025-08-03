@@ -1,0 +1,7 @@
+# Configurations here
+
+GOOGLE_SHEET_NAME = "AlgoTrade"
+CRED_FILE = "google_credentials.json"
+
+TELEGRAM_BOT_TOKEN = "8312415706:AAHEpFVCJcXLttq971xPJzR5Wv2s9ftOF2E"
+TELEGRAM_CHAT_ID = "6106016063"
